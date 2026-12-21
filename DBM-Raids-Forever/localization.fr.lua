@@ -36,10 +36,50 @@ L:SetGeneralLocalization{
 	name = "Ancien Griffe-nouée"
 }
 
+L = DBM:GetModLocalization("TormentoftheSayaad")
+
+L:SetGeneralLocalization{
+	name = "Torment of the Sayaad" -- CHECK
+}
+
+L = DBM:GetModLocalization("DellynarSongwood")
+
+L:SetGeneralLocalization{
+	name = "Del’lynar Chantebois"
+}
+
+L:SetWarningLocalization{
+	SpecWarnOrbGroup1 = "Orbe arcanique (%s) - Absorbez, groupe 1",--AI translated (check me)
+	SpecWarnOrbGroup2 = "Orbe arcanique (%s) - Absorbez, groupe 2"--AI translated (check me)
+}
+
+L:SetOptionLocalization{
+	SpecWarnOrbGroup1 = "Afficher une annonce spéciale pour absorber $spell:1295752 pour le groupe 1 (orbes impairs : 1, 3, 5, ...)",--AI translated (check me)
+	SpecWarnOrbGroup2 = "Afficher une annonce spéciale pour absorber $spell:1295752 pour le groupe 2 (orbes pairs : 2, 4, 6, ...)"--AI translated (check me)
+}
+
+L = DBM:GetModLocalization("SonyaDarkhallow")
+
+L:SetGeneralLocalization{
+	name = "Sonya Sanctombre"
+}
+
+L = DBM:GetModLocalization("Umbrinoth")
+
+L:SetGeneralLocalization{
+	name = "Umbrinoth" -- CHECK
+}
+
 L = DBM:GetModLocalization("WellofSorrow")
 
 L:SetGeneralLocalization{
 	name = "Puits du chagrin"
+}
+
+L = DBM:GetModLocalization("BarrowDeepsTrash")
+
+L:SetGeneralLocalization{
+	name = "Les profondeurs des Saisons : Ennemis communs"--AI translated (check me)
 }
 
 -----------------------------
@@ -121,4 +161,18 @@ L = DBM:GetModLocalization("TheWildKing")
 
 L:SetGeneralLocalization{
 	name = "Le roi sauvage"
+}
+
+L = DBM:GetModLocalization("HyjalSummitTrash")
+
+L:SetGeneralLocalization{
+	name = "Sommet d’Hyjal : Ennemis communs"--AI translated (check me)
+}
+
+L:SetTimerLocalization{
+	TimerFlight = "Vol"--AI translated (check me)
+}
+
+L:SetOptionLocalization{
+	TimerFlight = "Afficher un chronomètre pour le vol"--AI translated (check me)
 }

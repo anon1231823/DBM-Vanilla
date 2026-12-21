@@ -36,10 +36,50 @@ L:SetGeneralLocalization{
 	name = "Ancião Garrosca"
 }
 
+L = DBM:GetModLocalization("TormentoftheSayaad")
+
+L:SetGeneralLocalization{
+	name = "Torment of the Sayaad" -- CHECK
+}
+
+L = DBM:GetModLocalization("DellynarSongwood")
+
+L:SetGeneralLocalization{
+	name = "Del'lynar Cantadeira"
+}
+
+L:SetWarningLocalization{
+	SpecWarnOrbGroup1 = "Orbe Arcano (%s) - Absorva, grupo 1",--AI translated (check me)
+	SpecWarnOrbGroup2 = "Orbe Arcano (%s) - Absorva, grupo 2"--AI translated (check me)
+}
+
+L:SetOptionLocalization{
+	SpecWarnOrbGroup1 = "Exibir anúncio especial para absorver $spell:1295752 para o grupo 1 (orbes ímpares: 1, 3, 5, ...)",--AI translated (check me)
+	SpecWarnOrbGroup2 = "Exibir anúncio especial para absorver $spell:1295752 para o grupo 2 (orbes pares: 2, 4, 6, ...)"--AI translated (check me)
+}
+
+L = DBM:GetModLocalization("SonyaDarkhallow")
+
+L:SetGeneralLocalization{
+	name = "Sonya Santumbra"
+}
+
+L = DBM:GetModLocalization("Umbrinoth")
+
+L:SetGeneralLocalization{
+	name = "Umbrinoth" -- CHECK
+}
+
 L = DBM:GetModLocalization("WellofSorrow")
 
 L:SetGeneralLocalization{
 	name = "Poço dos Lamentos"
+}
+
+L = DBM:GetModLocalization("BarrowDeepsTrash")
+
+L:SetGeneralLocalization{
+	name = "Profundezas Tumulares: Lixo"--AI translated (check me)
 }
 
 -----------------------------
@@ -121,4 +161,18 @@ L = DBM:GetModLocalization("TheWildKing")
 
 L:SetGeneralLocalization{
 	name = "O Rei Selvagem"
+}
+
+L = DBM:GetModLocalization("HyjalSummitTrash")
+
+L:SetGeneralLocalization{
+	name = "Pico Hyjal: Lixo"--AI translated (check me)
+}
+
+L:SetTimerLocalization{
+	TimerFlight = "Voo"--AI translated (check me)
+}
+
+L:SetOptionLocalization{
+	TimerFlight = "Exibir cronômetro para o voo"--AI translated (check me)
 }
